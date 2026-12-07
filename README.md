@@ -1,6 +1,8 @@
 # gPlug Energy – Home Assistant Integration
 
+<!-- ha-marketplace:exclude-start -->
 [![Marketplace](https://img.shields.io/badge/HA_Marketplace-Catalog-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
+<!-- ha-marketplace:exclude-end -->
 [![Quality Scale](https://img.shields.io/badge/Quality_Scale-Silver-c0c0c0.svg)](https://developers.home-assistant.io/docs/core/integration-quality-scale/)
 [![Validate](https://github.com/FX6W9WZK/ha-gPlug-energy/actions/workflows/validate.yml/badge.svg)](https://github.com/FX6W9WZK/ha-gPlug-energy/actions)
 [![GitHub Release](https://img.shields.io/github/v/release/FX6W9WZK/ha-gPlug-energy)](https://github.com/FX6W9WZK/ha-gPlug-energy/releases)
@@ -49,6 +51,7 @@ Die Lovelace-Karte zeigt Echtzeit-Bezug/Einspeisung, HT/NT-Zählerstände und 3-
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (empfohlen)
@@ -65,6 +68,7 @@ Ordner `custom_components/gplug_energy/` nach `<config>/custom_components/` kopi
 
 ---
 
+<!-- ha-marketplace:exclude-end -->
 ## Einrichtung
 
 ### Parameter
