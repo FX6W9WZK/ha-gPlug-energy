@@ -1,1 +1,4 @@
 pytest-homeassistant-custom-component
+# habluetooth 10 removed recover_adapter, which the test harness patches;
+# cap until pytest-homeassistant-custom-component supports habluetooth >= 10.
+habluetooth<10
